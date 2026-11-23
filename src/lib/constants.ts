@@ -11,14 +11,16 @@ export const APP_CONFIG = {
 } as const;
 
 export const SITE_METADATA = {
-  title: `${PERSONAL_INFO.name} | Software & Network Engineer`,
+  title: `${PERSONAL_INFO.name} | Full Stack Developer`,
   description:
-    `Portofolio ${PERSONAL_INFO.name}, Software Engineer dan Network Engineer di Majalengka. Proyek web, mobile, infrastruktur jaringan, pengalaman, dan CV.`,
+    `Portofolio ${PERSONAL_INFO.name}, Full Stack Developer spesialis Web Full-Stack dan Mobile Apps di Majalengka. Proyek web, mobile, infrastruktur server, pengalaman, dan CV.`,
   keywords: [
     "Hafiz",
     PERSONAL_INFO.name,
+    "Full Stack Developer",
     "Web Developer",
     "Mobile Apps",
+    "Software Engineer",
     "Laravel",
     "React",
     "Next.js",

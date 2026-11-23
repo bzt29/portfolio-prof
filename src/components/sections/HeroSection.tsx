@@ -125,7 +125,7 @@ export default function HeroSection({ theme }: HeroSectionProps) {
                 isDark ? "text-white" : "text-slate-900"
               }`}
             >
-              Network Engineering &amp; ISP
+              ISP Web Billing &amp; Infrastructure
             </h3>
           </div>
           <p
@@ -133,7 +133,7 @@ export default function HeroSection({ theme }: HeroSectionProps) {
               isDark ? "text-slate-400" : "text-slate-600"
             }`}
           >
-            Teknisi Jaringan Mitra Resmi PT IOSYS untuk 1.000+ pelanggan (MikroTik, PPPoE, RADIUS) serta pembangunan ekosistem SIPRESGA &amp; SIMJU di PT MJU.
+            Pengembangan sistem web billing ISP berbasis RADIUS untuk 1.000+ pelanggan (Mitra Resmi PT IOSYS) serta absensi SIPRESGA &amp; SIMJU FinWorks di PT MJU.
           </p>
         </div>
       </div>

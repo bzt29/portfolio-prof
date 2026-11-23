@@ -2,7 +2,7 @@ import WhiteView from "@/components/WhiteView";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Syed M Hafiz Firdaus | Software & Network Engineer",
+  title: "Syed M Hafiz Firdaus | Full Stack Developer",
   alternates: { canonical: "/" },
   description: "Web & Mobile Developer Portfolio | White Theme",
 };

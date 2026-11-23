@@ -49,7 +49,16 @@ export function MobileOverviewSection({
           {PERSONAL_INFO.name}
         </h1>
         <p className="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1 px-4">
-          {PERSONAL_INFO.roleTitle} <span className="text-primary mx-1">|</span> {PERSONAL_INFO.roleSubtitle}
+          {PERSONAL_INFO.roleSubtitle &&
+          PERSONAL_INFO.roleSubtitle !== PERSONAL_INFO.roleTitle ? (
+            <>
+              {PERSONAL_INFO.roleTitle}{" "}
+              <span className="text-primary mx-1">|</span>{" "}
+              {PERSONAL_INFO.roleSubtitle}
+            </>
+          ) : (
+            PERSONAL_INFO.roleTitle
+          )}
         </p>
 
         {/* CTAs */}

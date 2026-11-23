@@ -41,7 +41,7 @@ export default function AboutSection({ theme }: AboutSectionProps) {
 
         {/* Dynamic Experience Highlight Cards */}
         <div className="space-y-3.5 mt-4">
-          {/* Card 1: Network Engineering Highlight (PT IOSYS PLANET HOTSPOT) */}
+          {/* Card 1: Part-Time Full-Stack Developer Highlight (Mitra Resmi PT IOSYS) */}
           <div
             className={`p-4 rounded-xl border space-y-3 ${
               isDark

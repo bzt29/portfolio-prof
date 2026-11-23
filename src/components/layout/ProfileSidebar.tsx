@@ -145,12 +145,17 @@ export default function ProfileSidebar({
         </h1>
         <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 flex items-center justify-center gap-1.5 flex-wrap font-medium">
           <span className="whitespace-nowrap">{PERSONAL_INFO.roleTitle}</span>
-          <span className={isDark ? "text-slate-600" : "text-slate-400"}>
-            /
-          </span>
-          <span className="whitespace-nowrap">
-            {PERSONAL_INFO.roleSubtitle}
-          </span>
+          {PERSONAL_INFO.roleSubtitle &&
+          PERSONAL_INFO.roleSubtitle !== PERSONAL_INFO.roleTitle ? (
+            <>
+              <span className={isDark ? "text-slate-600" : "text-slate-400"}>
+                /
+              </span>
+              <span className="whitespace-nowrap">
+                {PERSONAL_INFO.roleSubtitle}
+              </span>
+            </>
+          ) : null}
         </p>
         <div
           className={`mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-medium mx-auto whitespace-nowrap max-w-full border ${

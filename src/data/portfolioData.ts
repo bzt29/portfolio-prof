@@ -89,9 +89,9 @@ export interface NavSectionItem {
 export const PERSONAL_INFO = {
   name: "Syed M Hafiz Firdaus",
   shortName: "Hafiz",
-  roleTitle: "Software Engineer",
-  roleSubtitle: "Network Engineer",
-  fullRole: "Software Engineer & Network Engineer",
+  roleTitle: "Full Stack Developer",
+  roleSubtitle: "Full Stack Developer",
+  fullRole: "Full Stack Developer",
   location: "Majalengka, Jawa Barat, Indonesia",
   shortLocation: "Majalengka, Indonesia",
   email: "afizmuhammad132@gmail.com",
@@ -102,8 +102,8 @@ export const PERSONAL_INFO = {
   github: "https://github.com/bzt29",
   githubLabel: "github.com/bzt29",
   avatarUrl: "/assets/image.png",
-  cvUrl: "/assets/cv_ats_syed.pdf",
-  cvFileName: "CV ATS SYED.pdf",
+  cvUrl: "/assets/CV_FULLSTACK.pdf",
+  cvFileName: "CV_FULLSTACK.pdf",
   cvPages: [
     "/assets/cv-page-1.webp",
     "/assets/cv-page-2.webp",
@@ -112,34 +112,34 @@ export const PERSONAL_INFO = {
   systemStatus: "Available for Work",
   versionTag: "Portfolio v2.0",
   briefIntro:
-    "Software Engineer & Network Engineer spesialis Web Full-Stack dan Mobile Apps.",
+    "Full Stack Developer spesialis Web Full-Stack dan Mobile Apps.",
   detailedIntro:
-    "Halo! Saya Syed M Hafiz Firdaus, lulusan S1 Sistem Informasi dari Universitas Cipasung Tasikmalaya (IPK 3.37/4.00) dengan keahlian profesional dalam pengembangan aplikasi Web Full-Stack dan Mobile. Berpengalaman sebagai Network Technician & Network Engineer Mitra Resmi PT IOSYS (PLANET HOTSPOT) dalam mengelola infrastruktur ISP, konfigurasi MikroTik/PPPoE, dan billing RADIUS bagi 1.000+ pelanggan, serta aktif merilis 6+ aplikasi perangkat lunak bersama tim Codemalaya. Jelajahi karya dan portofolio saya di bawah ini.",
+    "Lulusan S1 Sistem Informasi (2026) dari Universitas Cipasung Tasikmalaya (IPK 3.37/4.00) dengan keahlian kuat dalam pengembangan aplikasi Web FullStack dan Mobile yang selaras dengan kebutuhan bisnis. Memiliki rekam jejak merancang dan merilis lebih dari 6 sistem berskala produksi mencakup sistem billing ISP berbasis RADIUS bagi 1.000+ pelanggan, aplikasi absensi dan penggajian untuk 100+ karyawan, serta platform manajemen keuangan yang meningkatkan efisiensi pelaporan hingga 40%. Menguasai siklus pengembangan perangkat lunak secara end-to-end, mulai dari analisis kebutuhan, perancangan basis data, pengembangan antarmuka pengguna, hingga deployment dan pengelolaan server Linux.",
   aboutParagraph1:
-    "Saya adalah seorang Software Engineer dan Network Engineer dengan keahlian profesional dalam pengembangan aplikasi Web Full-Stack dan Mobile. Memiliki kompetensi yang solid dalam manajemen basis data (MySQL, PostgreSQL), analisis data, serta administrasi jaringan (Linux Ubuntu, MikroTik). Lulusan S1 Sistem Informasi dari Universitas Cipasung Tasikmalaya dengan IPK 3.37/4.00.",
+    "Saya adalah seorang Full Stack Developer lulusan S1 Sistem Informasi (2026) dari Universitas Cipasung Tasikmalaya dengan IPK 3.37/4.00. Memiliki keahlian kuat dalam pengembangan aplikasi Web Full-Stack dan Mobile yang selaras dengan kebutuhan bisnis, serta menguasai siklus pengembangan perangkat lunak end-to-end mulai dari analisis kebutuhan, perancangan basis data, pengembangan antarmuka pengguna, hingga deployment dan pengelolaan server Linux.",
   aboutParagraph2:
-    "Berpengalaman aktif sebagai Network Technician & Network Engineer selaku Mitra Resmi PT IOSYS (PLANET HOTSPOT) di Majalengka dengan tanggung jawab mengelola infrastruktur RT RW Net dan server ISP bagi 1.000+ pelanggan di 3 kecamatan, konfigurasi PPPoE, hotspot, serta sistem billing berbasis RADIUS. Bersamaan dengan itu, saya berkolaborasi sebagai Freelance Software Engineer di Codemalaya dalam membangun dan merilis 6+ aplikasi web dan mobile bisnis, serta menuntaskan magang di PT Munggaran Jaya Utama Bandung dengan merancang sistem enterprise SIPRESGA (100+ karyawan) dan SIMJU FinWorks.",
+    "Memiliki rekam jejak merancang dan merilis lebih dari 6 sistem berskala produksi, mencakup sistem absensi & penggajian SIPRESGA untuk 100+ karyawan (Laravel & Kotlin) dan web keuangan SIMJU FinWorks di PT Munggaran Jaya Utama Bandung, perancangan aplikasi web billing ISP serta manajemen voucher hotspot berbasis RADIUS bagi 1.000+ pelanggan aktif di Mitra Resmi PT IOSYS, serta kolaborasi aktif merilis 6+ aplikasi web dan mobile bersama Codemalaya.",
   workInquiryText:
-    "Saya selalu terbuka untuk peluang kerja, freelance, maupun kolaborasi dalam pengembangan website dan aplikasi mobile. Jangan ragu untuk menghubungi saya.",
+    "Saya selalu terbuka untuk peluang kerja Full-Stack, freelance, maupun kolaborasi proyek web dan mobile. Jangan ragu untuk menghubungi saya.",
 };
 
 export const METRICS: MetricItem[] = [
   {
-    value: "6",
-    label: "Total Proyek Web",
-    sublabel: "Full-Stack Web Apps",
+    value: "6+",
+    label: "Sistem Produksi",
+    sublabel: "Web & Mobile Full-Stack",
     accent: "cyan",
   },
   {
-    value: "2",
-    label: "Total Proyek Mobile",
-    sublabel: "Kotlin Android & Flutter",
+    value: "40%",
+    label: "Efisiensi Laporan",
+    sublabel: "Automasi SIMJU FinWorks",
     accent: "brand",
   },
   {
     value: "1.000+",
-    label: "Pelanggan ISP",
-    sublabel: "Mitra Resmi PT IOSYS",
+    label: "Pelanggan Aktif",
+    sublabel: "Web Billing Mitra PT IOSYS",
     accent: "emerald",
   },
   {
@@ -151,25 +151,25 @@ export const METRICS: MetricItem[] = [
 ];
 
 export const NETWORK_HIGHLIGHT = {
-  company: "Mitra Resmi PT IOSYS (PLANET HOTSPOT)",
-  companyType: "Network Technician & Network Engineer",
-  period: "Juli 2020 - Sekarang",
+  company: "Mitra Resmi PT IOSYS, Majalengka",
+  companyType: "Full-Stack Developer (Part-Time)",
+  period: "Juli 2024 - Maret 2025",
   location: "Majalengka, Jawa Barat",
-  badge: "Active Experience • Jul 2020 - Sekarang",
-  systemName: "ISP Server & RT RW Net Infrastructure",
+  badge: "Part-Time Experience • Jul 2024 - Mar 2025",
+  systemName: "ISP Web Billing & RADIUS Hotspot",
   description:
-    "Mengelola infrastruktur RT RW Net dan server ISP PLANET HOTSPOT secara menyeluruh untuk 1.000+ pelanggan yang tersebar di 3 kecamatan. Bertanggung jawab atas konfigurasi router MikroTik, manajemen server PPPoE, perancangan sistem voucher hotspot, integrasi billing otomatis berbasis RADIUS, pemantauan QoS jaringan, serta penanganan troubleshooting dan instalasi perangkat keras lapangan.",
+    "Merancang dan mengembangkan aplikasi web billing ISP serta manajemen voucher hotspot berbasis RADIUS untuk mendukung operasional 1.000+ pelanggan aktif di 3 kecamatan. Membangun integrasi sistem backend dengan perangkat jaringan MikroTik RouterOS (PPPoE dan Hotspot) serta mengelola basis data pelanggan dan transaksi secara terpusat. Mengelola infrastruktur server berbasis Linux (Ubuntu), melakukan otomasi layanan jaringan, serta memantau performa sistem untuk menjaga stabilitas dan kualitas layanan (QoS).",
 };
 
 export const INTERNSHIP_HIGHLIGHT = {
-  company: "PT Munggaran Jaya Utama (Bandung)",
-  companyType: "Full-Stack & Mobile Developer (Magang Industri)",
+  company: "PT Munggaran Jaya Utama, Bandung",
+  companyType: "Full-Stack & Mobile Developer (Magang)",
   period: "November 2025 - Februari 2026",
   location: "Bandung, Jawa Barat",
   badge: "Internship Experience • Nov 2025 - Feb 2026",
   systemName: "SIPRESGA & SIMJU FinWorks",
   description:
-    "Membangun sistem absensi dan penggajian SIPRESGA untuk lebih dari 100 karyawan berbasis Laravel dan Kotlin yang dilengkapi face recognition, algoritma Haversine, dan deteksi fake GPS. Serta mengembangkan web full-stack keuangan SIMJU FinWorks dengan fitur pencatatan transaksi real-time, manajemen proyek, dan automasi laporan yang mampu menghemat waktu penyusunan laporan keuangan hingga 40%.",
+    "Membangun sistem absensi dan penggajian SIPRESGA untuk lebih dari 100 karyawan (Laravel & Kotlin) yang dilengkapi fitur face recognition, algoritma Haversine, dan deteksi fake GPS. Serta mengembangkan web full-stack keuangan SIMJU FinWorks dengan fitur pencatatan transaksi real-time, manajemen proyek, dan automasi laporan yang mampu menghemat waktu penyusunan laporan keuangan hingga 40%.",
 };
 
 export const DISCIPLINES: DisciplineItem[] = [
@@ -180,13 +180,13 @@ export const DISCIPLINES: DisciplineItem[] = [
     items: [
       "Laravel backend framework, Eloquent ORM & Filament admin panels.",
       "React.js & Next.js dynamic user interfaces with Tailwind CSS.",
-      "Relational database modeling with MySQL, normalization & transactions.",
+      "Relational database modeling with MySQL & PostgreSQL, transactions.",
       "RESTful API development, JWT / Sanctum authentication & services.",
     ],
   },
   {
     id: "mobile-dev",
-    title: "Mobile Apps & System Integration",
+    title: "Mobile App Development",
     iconType: "mobile",
     items: [
       "Kotlin Android native development with clean MVVM architecture.",
@@ -197,14 +197,14 @@ export const DISCIPLINES: DisciplineItem[] = [
   },
   {
     id: "network-eng",
-    title: "Network Engineering & Infrastructure",
+    title: "Database & Server Infrastructure",
     iconType: "network",
     fullWidth: true,
     items: [
-      "Perancangan topologi LAN/WLAN, IP subnetting IPv4/IPv6, dan segmentasi VLAN.",
-      "Konfigurasi router & switch (MikroTik / Cisco), static routing, OSPF, dan gateway redundancy.",
-      "Manajemen traffic, QoS (Bandwidth Management), firewall filtering rule, dan network security.",
-      "Implementasi VPN (WireGuard, OpenVPN, PPTP), manajemen server gateway, dan monitoring konektivitas.",
+      "Pengelolaan basis data relasional: MySQL, PostgreSQL, dan Supabase.",
+      "Administrasi server Linux (Ubuntu Server) & containerization Docker.",
+      "Integrasi sistem backend dengan MikroTik RouterOS API & RADIUS server.",
+      "Deployment, otomasi layanan jaringan, dan pemantauan stabilitas sistem.",
     ],
   },
 ];
@@ -894,7 +894,7 @@ export const EDUCATION_AND_JOURNEY: EducationJourneyItem[] = [
     period: "September 2022 - September 2026",
     badge: "Pendidikan • IPK 3.37",
     description:
-      "Program sarjana Sistem Informasi dengan fokus pada Full-Stack Web Development, Mobile Applications, manajemen basis data relasional, dan administrasi jaringan.",
+      "Program sarjana Sistem Informasi dengan fokus pada pengembangan aplikasi Web FullStack dan Mobile yang selaras dengan kebutuhan bisnis, perancangan basis data, dan pengelolaan siklus software end-to-end.",
     category: "degree",
   },
   {
@@ -904,7 +904,7 @@ export const EDUCATION_AND_JOURNEY: EducationJourneyItem[] = [
     period: "November 2025 - Februari 2026",
     badge: "Magang Industri • Bandung",
     description:
-      "Membangun ekosistem absensi & payroll SIPRESGA (100+ karyawan, Laravel & Kotlin, face recognition, Haversine, anti fake GPS) serta web keuangan SIMJU FinWorks (efisiensi laporan keuangan hingga 40%).",
+      "Membangun sistem absensi & penggajian SIPRESGA untuk 100+ karyawan (Laravel & Kotlin, face recognition, Haversine, deteksi fake GPS) serta web full-stack keuangan SIMJU FinWorks (efisiensi pelaporan hingga 40%).",
     category: "internship",
   },
   {
@@ -914,27 +914,27 @@ export const EDUCATION_AND_JOURNEY: EducationJourneyItem[] = [
     period: "Maret 2023 - Sekarang",
     badge: "Freelance • 6+ Aplikasi",
     description:
-      "Berkolaborasi dalam tim mengembangkan dan merilis 6+ aplikasi web dan mobile full-stack berbasis Laravel, Next.js, Tailwind CSS, MySQL, dan PostgreSQL sesuai kebutuhan bisnis klien.",
+      "Berkolaborasi dalam tim untuk mengembangkan dan merilis 6+ aplikasi web dan mobile fullstack (Laravel, Next.js, Tailwind CSS, MySQL, PostgreSQL) sesuai kebutuhan bisnis klien dari analisis hingga deployment.",
     category: "web",
   },
   {
     id: "network-iosys",
-    title: "Network Technician & Network Engineer",
-    institution: "Mitra Resmi PT IOSYS (PLANET HOTSPOT), Majalengka",
-    period: "Juli 2020 - Sekarang",
-    badge: "Teknisi ISP • 1.000+ Klien",
+    title: "Full-Stack Developer (Part-Time)",
+    institution: "Mitra Resmi PT IOSYS, Majalengka",
+    period: "Juli 2024 - Maret 2025",
+    badge: "Part-Time • 1.000+ Pelanggan",
     description:
-      "Mengelola infrastruktur RT RW Net dan server ISP PLANET HOTSPOT bagi 1.000+ pelanggan di 3 kecamatan, konfigurasi MikroTik, server PPPoE, sistem voucher hotspot, sistem billing RADIUS, dan monitoring QoS.",
+      "Merancang aplikasi web billing ISP & manajemen voucher hotspot berbasis RADIUS untuk 1.000+ pelanggan aktif di 3 kecamatan, integrasi backend dengan MikroTik RouterOS (PPPoE/Hotspot), dan pengelolaan server Linux Ubuntu.",
     category: "internship",
   },
   {
     id: "organization-uncip",
-    title: "Anggota & Inovator Digital",
-    institution: "Uncip Society • Universitas Cipasung",
+    title: "Anggota (Pengalaman Organisasi)",
+    institution: "Uncip Society – Universitas Cipasung Tasikmalaya",
     period: "Maret 2023 - Agustus 2025",
     badge: "Innovillage & P2MW",
     description:
-      "Merancang dan mengembangkan prototipe alat pakan otomatis berbasis IoT bertenaga surya pada kompetisi Innovillage 2023 & 2024, serta validasi ide bisnis digital program P2MW 2025.",
+      "Merancang & mengembangkan 1 prototype alat pakan otomatis berbasis IoT bertenaga surya pada Innovillage 2023, proyek sosial Innovillage 2024, serta validasi ide bisnis digital program P2MW 2025.",
     category: "mobile",
   },
 ];
@@ -951,16 +951,6 @@ export const TECH_SKILLS: TechSkillItem[] = [
     level: "Advanced",
   },
   {
-    name: "React.js",
-    color: "#61DAFB",
-    category: "frontend",
-    type: "Frontend Library",
-    description:
-      "Component-driven user interfaces, state management, custom hooks, and dynamic web experiences.",
-    projects: ["Portfolio", "Admin Dashboards"],
-    level: "Proficient",
-  },
-  {
     name: "Next.js",
     color: "#ffffff",
     category: "frontend",
@@ -968,6 +958,16 @@ export const TECH_SKILLS: TechSkillItem[] = [
     description:
       "Full-stack React framework with App Router, server rendering (SSR/SSG), and performance optimization.",
     projects: ["Web Portals", "Portfolio v2"],
+    level: "Proficient",
+  },
+  {
+    name: "React.js",
+    color: "#61DAFB",
+    category: "frontend",
+    type: "Frontend Library",
+    description:
+      "Component-driven user interfaces, state management, custom hooks, and dynamic web experiences.",
+    projects: ["Portfolio", "Admin Dashboards"],
     level: "Proficient",
   },
   {
@@ -981,6 +981,26 @@ export const TECH_SKILLS: TechSkillItem[] = [
     level: "Advanced",
   },
   {
+    name: "TypeScript & JS",
+    color: "#3178C6",
+    category: "frontend",
+    type: "Programming Language",
+    description:
+      "Modern JavaScript & TypeScript with strong typing, async paradigms, and scalable clean code.",
+    projects: ["Next.js Apps", "Frontend Dashboards"],
+    level: "Proficient",
+  },
+  {
+    name: "PHP",
+    color: "#777BB4",
+    category: "backend",
+    type: "Backend Language",
+    description:
+      "Modern PHP 8+ object-oriented development, MVC patterns, dependency injection, and REST APIs.",
+    projects: ["Laravel Backends", "API Services"],
+    level: "Advanced",
+  },
+  {
     name: "Kotlin",
     color: "#738ADB",
     category: "mobile",
@@ -991,24 +1011,14 @@ export const TECH_SKILLS: TechSkillItem[] = [
     level: "Proficient",
   },
   {
-    name: "Flutter",
+    name: "Flutter & Dart",
     color: "#02569B",
     category: "mobile",
     type: "Cross-Platform",
     description:
       "Cross-platform mobile apps with Dart, widget trees, responsive layouts, and REST API integration.",
-    projects: ["Mobile Prototypes"],
+    projects: ["Mobile Prototypes", "IoT Apps"],
     level: "Intermediate",
-  },
-  {
-    name: "Supabase",
-    color: "#3FCF8E",
-    category: "backend",
-    type: "Backend & Auth",
-    description:
-      "Cloud database platform with PostgreSQL, authentication flows, row-level security, and realtime sync.",
-    projects: ["Cloud Systems"],
-    level: "Proficient",
   },
   {
     name: "MySQL",
@@ -1021,6 +1031,46 @@ export const TECH_SKILLS: TechSkillItem[] = [
     level: "Advanced",
   },
   {
+    name: "PostgreSQL",
+    color: "#336791",
+    category: "database",
+    type: "Relational DB",
+    description:
+      "Advanced relational SQL, constraints, transactions, and data integrity for business applications.",
+    projects: ["Codemalaya Projects", "Enterprise Systems"],
+    level: "Proficient",
+  },
+  {
+    name: "Supabase",
+    color: "#3FCF8E",
+    category: "database",
+    type: "Backend & DB",
+    description:
+      "Cloud database platform with PostgreSQL, authentication flows, row-level security, and realtime sync.",
+    projects: ["Cloud Systems"],
+    level: "Proficient",
+  },
+  {
+    name: "Linux (Ubuntu)",
+    color: "#E95420",
+    category: "tools",
+    type: "System Admin",
+    description:
+      "Linux server administration, service management, network automation, and QoS stability monitoring.",
+    projects: ["ISP Server", "Production Deployments"],
+    level: "Proficient",
+  },
+  {
+    name: "Docker & DevOps",
+    color: "#2496ED",
+    category: "tools",
+    type: "Containerization",
+    description:
+      "Containerization, environment isolation, Docker compose, and deployment automation.",
+    projects: ["Production Deployments"],
+    level: "Intermediate",
+  },
+  {
     name: "Filament",
     color: "#f59e0b",
     category: "tools",
@@ -1031,7 +1081,7 @@ export const TECH_SKILLS: TechSkillItem[] = [
     level: "Advanced",
   },
   {
-    name: "GitHub",
+    name: "Git & GitHub",
     color: "#a855f7",
     category: "tools",
     type: "Version Control",
@@ -1039,6 +1089,26 @@ export const TECH_SKILLS: TechSkillItem[] = [
       "Git version control, collaborative workflows, branch strategies, pull requests, and repository maintenance.",
     projects: ["github.com/bzt29"],
     level: "Advanced",
+  },
+  {
+    name: "Postman & APIs",
+    color: "#FF6C37",
+    category: "tools",
+    type: "API Testing",
+    description:
+      "RESTful API design, endpoint testing, request/response validation, and integration workflows.",
+    projects: ["Backend Services"],
+    level: "Proficient",
+  },
+  {
+    name: "Figma",
+    color: "#F24E1E",
+    category: "tools",
+    type: "UI/UX Design",
+    description:
+      "User interface wireframing, component design systems, and responsive layout prototyping.",
+    projects: ["Web & Mobile Design"],
+    level: "Proficient",
   },
 ];
 

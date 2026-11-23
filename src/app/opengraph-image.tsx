@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { PERSONAL_INFO } from "@/data/portfolioData";
 import { APP_CONFIG } from "@/lib/constants";
 
-export const alt = `${PERSONAL_INFO.name} — Software Engineer & Network Engineer`;
+export const alt = `${PERSONAL_INFO.name} — Full Stack Developer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
