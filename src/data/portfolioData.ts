@@ -102,8 +102,8 @@ export const PERSONAL_INFO = {
   github: "https://github.com/bzt29",
   githubLabel: "github.com/bzt29",
   avatarUrl: "/assets/image.png",
-  cvUrl: "/assets/CV_FULLSTACK.pdf",
-  cvFileName: "CV_FULLSTACK.pdf",
+  cvUrl: "/assets/CV_Prof.pdf",
+  cvFileName: "CV_Prof.pdf",
   cvPages: [
     "/assets/cv-page-1.webp",
     "/assets/cv-page-2.webp",
@@ -911,7 +911,7 @@ export const EDUCATION_AND_JOURNEY: EducationJourneyItem[] = [
     id: "freelance-codemalaya",
     title: "Freelance Software Engineer",
     institution: "Codemalaya, Tasikmalaya",
-    period: "Maret 2023 - Sekarang",
+    period: "Maret 2023 – September 2026",
     badge: "Freelance • 6+ Aplikasi",
     description:
       "Berkolaborasi dalam tim untuk mengembangkan dan merilis 6+ aplikasi web dan mobile fullstack (Laravel, Next.js, Tailwind CSS, MySQL, PostgreSQL) sesuai kebutuhan bisnis klien dari analisis hingga deployment.",
