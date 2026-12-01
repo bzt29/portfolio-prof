@@ -291,13 +291,27 @@ function ProjectCard({ project, theme }: ProjectCardProps) {
             </span>
           ))}
         </div>
-        <span
-          className={`font-mono text-[11px] font-semibold self-start sm:self-auto ${
-            isDark ? "text-cyan-400" : "text-brand-600"
-          }`}
-        >
-          {project.typeLabel}
-        </span>
+        {project.demo ? (
+          <a
+            href={project.demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Kunjungi proyek ${project.title} (tab baru)`}
+            className={`font-mono text-xs font-semibold underline underline-offset-4 self-start sm:self-auto rounded focus-visible:outline-2 focus-visible:outline-offset-4 ${
+              isDark ? "text-cyan-400 hover:text-cyan-300" : "text-brand-600 hover:text-brand-700"
+            }`}
+          >
+            {new URL(project.demo).hostname}
+          </a>
+        ) : (
+          <span
+            className={`font-mono text-[11px] font-semibold self-start sm:self-auto ${
+              isDark ? "text-cyan-400" : "text-brand-600"
+            }`}
+          >
+            {project.typeLabel}
+          </span>
+        )}
       </div>
     </article>
   );
@@ -307,7 +321,7 @@ export default function ProjectsSection({ theme }: ProjectsSectionProps) {
   const isDark = theme === "dark";
   const [filterMode, setFilterMode] = useState<"featured" | "all">("featured");
 
-  // Show 4 flagship cards by default, or all 6 if user switches to "all"
+  // Show the four newest cards by default, or the full collection.
   const displayedProjects =
     filterMode === "featured" ? PROJECTS.slice(0, 4) : PROJECTS;
 

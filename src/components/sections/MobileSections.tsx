@@ -313,6 +313,17 @@ function MobileProjectCard({
           </span>
         ))}
       </div>
+      {project.demo && (
+        <a
+          href={project.demo}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Kunjungi proyek ${project.title} (tab baru)`}
+          className="inline-flex min-h-11 items-center rounded text-sm font-mono font-semibold text-primary underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4"
+        >
+          {new URL(project.demo).hostname}
+        </a>
+      )}
     </div>
   );
 }
