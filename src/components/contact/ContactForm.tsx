@@ -21,6 +21,7 @@ export default function ContactForm({
   const [email, setEmail] = useState("");
   const [subject, setSubject] = useState("Project Inquiry");
   const [message, setMessage] = useState("");
+  const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [fieldErrors, setFieldErrors] = useState<{
@@ -72,6 +73,7 @@ export default function ContactForm({
           email: email.trim(),
           subject,
           message: message.trim(),
+          website,
         }),
       });
 
@@ -96,6 +98,7 @@ export default function ContactForm({
     setEmail("");
     setSubject("Project Inquiry");
     setMessage("");
+    setWebsite("");
     setStatus("idle");
     setErrorMessage(null);
     setFieldErrors({});
@@ -188,6 +191,17 @@ export default function ContactForm({
       ) : (
         /* Form Inputs */
         <form onSubmit={handleSubmit} className={isSidebar ? "space-y-2" : "space-y-2.5"}>
+          {/* Honeypot anti-spam field */}
+          <input
+            type="text"
+            name="website"
+            value={website}
+            onChange={(e) => setWebsite(e.target.value)}
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            className="hidden"
+          />
           {/* Name & Email Fields */}
           <div className={isSidebar ? "grid grid-cols-2 gap-2" : "space-y-2.5"}>
             <div>

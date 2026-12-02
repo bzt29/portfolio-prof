@@ -6,6 +6,8 @@ export interface ApiResponse<T = unknown> {
   timestamp: string;
 }
 
+export type EmailProvider = "smtp" | "resend" | "formspree" | "web3forms";
+
 export interface ContactMessageRequest {
   name: string;
   email: string;
@@ -16,4 +18,5 @@ export interface ContactMessageRequest {
 export interface ContactMessageResponse {
   messageId: string;
   delivered: boolean;
+  provider: EmailProvider;
 }
